@@ -1044,6 +1044,23 @@ img {
     box-shadow: 0 14px 34px rgba(255, 255, 255, 0.18);
 }
 
+.btn-ios-soon {
+    padding-right: 16px;
+}
+
+.soon-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    background: rgba(196, 181, 253, 0.16);
+    border: 1px solid rgba(196, 181, 253, 0.35);
+    color: var(--lavender);
+}
+
 /* Final CTA */
 .final-cta {
     padding: 64px 32px;
@@ -1382,6 +1399,12 @@ img {
 
 [data-theme="light"] .btn-apple:hover {
     background: #27272a;
+}
+
+[data-theme="light"] .soon-badge {
+    background: #f3eefa;
+    border-color: #d8c8ee;
+    color: #6b3fa0;
 }
 
 [data-theme="light"] .stats-grid {

@@ -221,6 +221,24 @@
         });
     }
 
+    // Pre-fill contact form when clicking an "iOS Coming Soon / Notify me" link
+    const contactTopic = document.getElementById("contactTopic");
+    const contactMessage = document.getElementById("contactMessage");
+    const contactEmail = document.getElementById("contactEmail");
+    document.querySelectorAll("[data-ios-notify]").forEach((trigger) => {
+        trigger.addEventListener("click", () => {
+            if (contactTopic) {
+                contactTopic.value = "iOS launch notification";
+            }
+            if (contactMessage && !contactMessage.value.trim()) {
+                contactMessage.value = "Please notify me when TuneSnap for iOS & Apple CarPlay launches!";
+            }
+            if (contactEmail) {
+                setTimeout(() => contactEmail.focus({ preventScroll: true }), 450);
+            }
+        });
+    });
+
     // Floating Scroll-to-Top button
     const scrollTopBtn = document.getElementById("scrollTopBtn");
     if (scrollTopBtn) {
